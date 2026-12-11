@@ -1,61 +1,32 @@
-# Hi, I'm Seddike Tanvir 👋
+## Hi! I'm Seddike Tanvir
+###### Learner | Web Developer | Tech Enthusiast
 
-**Learner | Web Developer | Tech Enthusiast**
-
-I'm an undergraduate Computer Science and Engineering student from Narsingdi, Bangladesh, passionate about web development, problem-solving, and learning new technologies.
-
-I enjoy building responsive, user-friendly web applications and exploring new tools to improve my development skills. Currently, I'm focused on front-end development while gradually expanding my knowledge of back-end technologies.
-
-### Tech Stack
-
-**Languages & Core Technologies**
+I’m Seddike Tanvir, a front-end developer from Narsingdi,Bangladesh. I'm passionate on developing responsive & user friendly web applications. 
+I’m an undergraduate Computer Science & Engineering (CSE) student who love to write code & solve real-world problem, to learn new skills & gain knowledge everyday.
 
 
+Expertise:<br>
+🔸 HTML5<br> 
+🔸 CSS3<br>
+🔸 JAVASCRIPT<br>
+🔸 Tailwind CSS<br>
+🔸 React<br>
 
 
-\
+Currently:
+-  I’m working on front-end Web development.
+-  I'm very interested in back-end, and hope to do well with this stack.
 
 
-**Frameworks & Libraries**
+Links to reach me :     
+[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/seddike-tanvir)   [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/SeddikeTanvir)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://instagram.com/seddike_tanvir)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg' alt='twitter' height='40'>](https://twitter.com/SeddikeTanvir)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/seddike-tanvir/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/messenger.svg' alt='messenger' height='40'>](https://m.me/seddike.tanvir)
 
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=seddike-tanvir&show_icons=true)  
 
+![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=seddike-tanvir)  
 
+![GitHub metrics](https://metrics.lecoq.io/seddike-tanvir)  
 
+![GitHub streak stats](https://github-readme-streak-stats.herokuapp.com/?user=seddike-tanvir)  
 
-\
-
-
-**Tools & Platforms**
-
-
-
-
-
-\
-
-
-### Currently
-
--  Working on front-end web development projects.
--  Learning back-end development and exploring new technologies.
--  Open to collaborating on interesting web development projects.
--  Interested in problem-solving, software development, and emerging technologies.
-
-### Connect With Me
-
-
-
-
-
-\
-
-
-### GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=seddike-tanvir&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=seddike-tanvir\&show_icons=true\&hide_border=true\&theme=transparent)" height="165" alt="GitHub Stats" />   \<img src="[https://streak-stats.demolab.com/?user=seddike-tanvir&hide_border=true&theme=transparent](https://streak-stats.demolab.com/?user=seddike-tanvir\&hide_border=true\&theme=transparent)" height="165" alt="GitHub Streak" /> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=seddike-tanvir&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=seddike-tanvir\&layout=compact\&hide_border=true\&theme=transparent)" alt="Top Languages" /> \</p>
-
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=seddike-tanvir&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=seddike-tanvir\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-\</p>
+![Profile views](https://gpvc.arturio.dev/seddike-tanvir)  
